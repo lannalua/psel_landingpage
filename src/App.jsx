@@ -1,10 +1,13 @@
 import React from "react";
+import Home from "./components/Home";
+import NavBar from "./components/Narbar";
 import "./App.css";
 
 function App() {
   return (
     <div className="App">
-      <h1>Hello, World!</h1>
+      <Home />
+      <NavBar />
     </div>
   );
 }
