@@ -1,11 +1,17 @@
 import React from "react";
 import NavBar from "./Narbar";
+import Bannerbackground from "../assets/home-banner-background.png";
+import BannerImage from "../assets/home-banner-image.png";
+import { FiArrowRight } from "react-icons/fi";
+
 
 const Home = () => {
     return <>
-        <NavBar />
+        <NavBar/>
         <div className="home-container">
-            {/* Conteúdo da home aqui */}
+            <div className="home-banner-container">
+                <img src={Bannerbackground} alt="" />
+            </div>
         </div>
     </>;
 };
